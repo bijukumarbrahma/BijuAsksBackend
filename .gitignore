@@ -1,0 +1,19 @@
+# Environment variables (contains secrets)
+.env
+
+# SSL certificates (contains sensitive data)
+*.pem
+
+# Composer dependencies (if any)
+vendor/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
