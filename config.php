@@ -30,11 +30,11 @@ if (file_exists(__DIR__ . '/.env')) {
 }
 
 // Get environment variables
-$db_host = $_ENV['DB_HOST'] ?? getenv('DB_HOST') ?? 'localhost';
-$db_name = $_ENV['DB_NAME'] ?? getenv('DB_NAME') ?? 'bijuasks';
-$db_user = $_ENV['DB_USER'] ?? getenv('DB_USER') ?? 'root';
-$db_pass = $_ENV['DB_PASSWORD'] ?? getenv('DB_PASSWORD') ?? getenv('DB_PASS') ?? '';
-$db_port = $_ENV['DB_PORT'] ?? getenv('DB_PORT') ?? '3306';
+$db_host = $_ENV['DB_HOST'] ?? getenv('DB_HOST') ;
+$db_name = $_ENV['DB_NAME'] ?? getenv('DB_NAME')';
+$db_user = $_ENV['DB_USER'] ?? getenv('DB_USER');
+$db_pass = $_ENV['DB_PASSWORD'] ?? getenv('DB_PASSWORD');
+$db_port = $_ENV['DB_PORT'] ?? getenv('DB_PORT')';
 $db_ssl_ca = $_ENV['DB_SSL_CA_PATH'] ?? getenv('DB_SSL_CA_PATH') ?? __DIR__ . '/ca.pem';
 
 // SSL connection options for cloud databases
